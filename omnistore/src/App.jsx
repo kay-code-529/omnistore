@@ -6,9 +6,11 @@ import products from './data/products'
 function App() {
   return (
     <div>
-      <Header />
-      <ProductGrid products={products} />
-    </div>
+  <Header />
+  <ProductGrid products={products} />
+  <Footer />
+</div>
+    
   )
 }
 

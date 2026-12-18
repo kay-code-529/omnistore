@@ -1,6 +1,7 @@
 function ProductCard({ product }) {
   return (
     <div className="product-card">
+       {product.onSale && <span className="sale-badge">On Sale</span>}
       <img
         className="product-image"
         src={product.image}

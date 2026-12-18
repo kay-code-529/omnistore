@@ -47,6 +47,7 @@ const products = [
     price: 24.0,
     category: "Sports",
     image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsgcbRHh4X_S-BrLO1VgGeMUd3S4-htIPIxlwhbT8aGScXk0s8q2Yh7uc&s=10",
+    onSale: true,
   },
   {
     id: 8,

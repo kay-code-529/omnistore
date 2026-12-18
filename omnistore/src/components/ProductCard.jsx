@@ -9,7 +9,8 @@ function ProductCard({ product }) {
       <div className="product-info">
         <span className="product-category">{product.category}</span>
         <h3 className="product-title">{product.title}</h3>
-        <p className="product-price">${product.price.toFixed(2)}</p>
+        <p className="product-price">
+  {product.price.toLocaleString('en-IN', { style: 'currency', currency: 'INR' })}</p>
       </div>
     </div>
   );
